@@ -1,0 +1,6 @@
+{
+  "name": "CapiDúo: Humedal en Pareja",
+  "description": "Juego cooperativo 3D realista de capibaras en pareja con modo local y online con código de sala, personalización de sombreros y accesorios, misiones en el humedal y minijuegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

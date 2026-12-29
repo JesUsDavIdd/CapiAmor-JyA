@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #111b16;
+    color: #f7f5ee;
+  }
+
+  button,
+  a,
+  input {
+    font-family: inherit;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for modals/drawers */
+.capi-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.capi-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.capi-scroll::-webkit-scrollbar-thumb {
+  background: rgba(247, 245, 238, 0.22);
+  border-radius: 3px;
+}
+.capi-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(247, 245, 238, 0.36);
+}
